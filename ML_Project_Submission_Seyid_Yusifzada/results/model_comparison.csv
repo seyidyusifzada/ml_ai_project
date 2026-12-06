@@ -1,0 +1,9 @@
+Model,pr_auc_mean,pr_auc_std,roc_auc_mean,roc_auc_std,f1_mean,f1_std,best_params
+Logistic Regression (L2),0.8291,0.0253,0.9527,0.0082,0.7044,0.0391,{'clf__C': 4.6415888336127775}
+Baseline: Logistic Regression (C=1),0.8284,0.0251,0.9528,0.0086,0.6982,0.0553,
+SVM (RBF),0.7992,0.0128,0.9441,0.0082,0.6642,0.0192,"{'clf__C': 13.894954943731374, 'clf__gamma': 0.005}"
+Gradient Boosting,0.7204,0.0399,0.9096,0.0162,0.5558,0.044,"{'clf__learning_rate': 0.1, 'clf__max_depth': 2, 'clf__n_estimators': 150}"
+Random Forest,0.6806,0.058,0.8912,0.0229,0.1898,0.0615,"{'clf__max_depth': None, 'clf__max_features': 'sqrt', 'clf__min_samples_leaf': 5}"
+K-Nearest Neighbors,0.6485,0.0328,0.8725,0.0177,0.0271,0.0221,"{'clf__n_neighbors': 45, 'clf__p': 1, 'clf__weights': 'distance'}"
+Decision Tree,0.3872,0.0621,0.6933,0.0585,0.4007,0.0756,"{'clf__max_depth': None, 'clf__min_samples_leaf': 10}"
+Baseline: Dummy (Stratified),0.1824,0.0074,0.5022,0.0234,0.1724,0.041,
